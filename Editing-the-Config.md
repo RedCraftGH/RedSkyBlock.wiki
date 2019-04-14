@@ -16,4 +16,4 @@ Here is a list of things you can change within the config file:
 * MemberLimit: This number is the maximum amount of members a player can have on their island. If this is 0, there is no limit.
 * Island Size: This number is the initial island boundary size for newly generated islands.
 
-Once you have made all of the edits you'd like, save the file. Now you're ready to log on to your server, where you can continue setting up the plugin using commands.
+Once you have made all of the edits you'd like, save the file. Now you're ready to log on to your server, where you can continue [setting up the plugin using commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Setting-up-with-Commands).
