@@ -10,3 +10,6 @@ Welcome to the RedSkyBlock wiki! Use this wiki, if needed, as an aid to using th
 
 [Creating an Island](https://github.com/RedCraftGH/RedSkyBlock/wiki/Creating-an-Island)
 
+[Admin Commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Admin-Commands)
+
+[Player Commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Player-Commands)
