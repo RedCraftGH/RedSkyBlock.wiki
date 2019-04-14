@@ -25,4 +25,4 @@ Now, when a new player runs the command `/is create`, they will generate the sam
 
 If you would like to turn off custom islands and go back to the generic SkyBlock island, just run the command `/is custom off`. Similarly, if you would like to reenable your custom island, just run the command `/is custom on`
 
-Now would be a great time to have some players create their islands!
+Now would be a great time to have some players [create their islands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Creating-an-Island)!
