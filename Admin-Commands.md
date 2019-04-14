@@ -15,3 +15,5 @@ Admin commands are very, very useful. And, for whatever reason you may need, the
 | /is reload                       | Reload the config file                 | /is reload                | load        |
 | /is setworld                     | Set the main SkyBlock World            | /is setworld              | sw          |
 | /is createworld \<name>          | Create the Main SkyBlock world         | /is createworld SkyBlock  | cw          |
+
+This, however, is only a fraction of the commands offered by RedSkyBlock. Let's take a look at all the other commands next.
