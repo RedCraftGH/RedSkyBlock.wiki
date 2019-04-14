@@ -4,4 +4,4 @@ Once you have a server up and running, find the plugins folder in your server fi
 
 After you have placed the plugin into the plugins folder, restart your server. That's it! RedSkyBlock is now installed on your server.
 
-Next, take a look at how to edit the plugin's config to customize how the plugin works for your server.
+Next, take a look at how to edit the plugin's [config](https://github.com/RedCraftGH/RedSkyBlock/wiki/Editing-the-Config) to customize how the plugin works for your server.
