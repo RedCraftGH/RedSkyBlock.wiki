@@ -28,7 +28,7 @@ Your island has a ton of data now! And if you want to see all of your island, or
 
 Of course, if you'd like to see some of the top islands on a server--the real big boy islands--just run the command `/is top`. This command will calculate the top 5 islands on a server and display the owner, and their island's island worth, in a neat leaderboard style for you.
 
-Now that you know about some of the top islands, you should go visit them! And you can! Just run the command `/is tp <player>` and...BAM...Just like that, you should appear on their island. Take some time to look around. Get to know the other players. Have fun.
+Now that you know about some of the top islands, you should go visit them! And you can! Just run the command `/is tp <player>` and...BAM...Just like that, you should appear on their island. Take some time to look around. Get to know the other players. Have fun. And when you're ready to go to your home island just run the command `/is tp`.
 
 After a long day of fun with your friends and visiting all the cool islands on a server, if you come back to your island and decide you just want a fresh start. You can completely reset your island by running the command `/is reset`.
 
