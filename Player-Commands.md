@@ -24,4 +24,4 @@ RedSkyBlock comes with a lot of commands for the players. Here they are.
 | /is help [page #]   | View the RedSkyBlock help menu     | /is help 4            | sw                               |
 | /is reset           | Completely reset your island       | /is reset             | restart                          |
 
-If you have any questions regarding RedSkyBlock, feel free to join my discord server for help: 
+If you have any questions regarding RedSkyBlock, feel free to join my discord server for help: [Red Development](https://discord.gg/8s2sbvr)
