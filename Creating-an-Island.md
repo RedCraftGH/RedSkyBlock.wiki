@@ -32,4 +32,4 @@ Now that you know about some of the top islands, you should go visit them! And y
 
 After a long day of fun with your friends and visiting all the cool islands on a server, if you come back to your island and decide you just want a fresh start. You can completely reset your island by running the command `/is reset`.
 
-Now, you're a SkyBlock expert! Congratulations! Let's move on to some of the [admin commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Admin-Commands), which can greatly benefit your server and it's community.
+Now, you're a SkyBlock expert! Congratulations! Let's move on to making some SkyBlock challenges, which can greatly benefit your server and it's community.
