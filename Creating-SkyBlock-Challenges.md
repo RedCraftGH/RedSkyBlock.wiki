@@ -1,7 +1,8 @@
 Challenges are a great way to help new players learn the ropes of SkyBlock AND give some of the more advanced players some extra things to do. Fortunately, RedSkyBlock now supports custom challenges and it comes with a few built-in challenges to get you started. Not only that but creating and implementing a new challenge is SUPER easy.
 
 To get started, open your config.yml file and scroll down to the Challenges area. There, you should see a list of 10 challenges that are all built-in to the plugin.
-`Challenges:
+```yaml
+Challenges:
   easy:collect:4:0:64:Cobble Generator:
     repeating: false
     rewards:
@@ -43,7 +44,8 @@ To get started, open your config.yml file and scroll down to the Challenges area
   advanced:collect:4:0:2000:Cobble Champion:
     repeating: false
     rewards:
-      - 35 value`
+      - 35 value
+```
 
 If you look closely, you can see that the first part of each challenge distinguishes the challenge's **difficulty**. There are 3 values for difficulty currently: easy, intermediate, and advanced. Of course, the difficulty is only visual and will not affect gameplay.
 
