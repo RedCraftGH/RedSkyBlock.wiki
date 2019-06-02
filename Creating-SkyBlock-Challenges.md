@@ -73,4 +73,4 @@ Here is what a completed challenge should look like:
     rewards:
       - 5 value`
 
-Awesome! Now your players have some challenges to complete! Now, you know all you need to know about SkyBlock, but you should still go take a look at the Admin Commands to see what is possible.
+Awesome! Now your players have some challenges to complete! Now, you know all you need to know about SkyBlock, but you should still go take a look at the [Admin Commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Admin-Commands) to see what is possible.
