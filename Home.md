@@ -6,8 +6,6 @@ Welcome to the RedSkyBlock wiki! Use this wiki, if needed, as an aid to using th
 
 [Setting up with Commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Setting-up-with-Commands)
 
-[Creating Custom Island Templates](https://github.com/RedCraftGH/RedSkyBlock/wiki/Creating-Custom-Island-Templates)
-
 [Creating an Island](https://github.com/RedCraftGH/RedSkyBlock/wiki/Creating-an-Island)
 
 [Admin Commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Admin-Commands)
