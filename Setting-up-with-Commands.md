@@ -12,7 +12,8 @@ To begin, you should run either `/is createworld <worldname>` or `/is setworld`.
 2: z1
 3: x2
 4: y2
-5: z2```
+5: z2
+```
 Then run the /is updatezone command.
 
 That's it for setting up with commands! Now you can move on to detailed examples for using some of the more complex commands featured in RedSkyBlock: Like setting up [custom island templates](https://github.com/RedCraftGH/RedSkyBlock/wiki/Creating-Custom-Island-Templates).
