@@ -14,4 +14,4 @@ Sometimes, some people can do weird things, and if you have a member who is bein
 
 Now that you have an awesome island, you might want to go and visit some other islands. You can do just that with the `/is tp [player]` command. And, when you're ready to head back home, just run the command `/is tp`.
 
-Now, you're a SkyBlock expert! Congratulations! Let's move on to making some [SkyBlock challenges](https://github.com/RedCraftGH/RedSkyBlock/wiki/Creating-SkyBlock-Challenges), which can greatly benefit your server and it's community.
+Now, let's continue on the journey to becoming a skyblock expert as those are only a fraction of the commands. Here's the full list of [player commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Player-Commands/)
