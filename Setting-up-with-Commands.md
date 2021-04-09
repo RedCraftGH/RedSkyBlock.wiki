@@ -19,4 +19,4 @@ Fortunately, the process for setting up nether islands is the same! The only dif
 
 **The updatezone command**: That's right! You use the same command to update the nether zone. However, it must be used like this: `/is updatezone nether`
 
-That's it for setting up with commands! Now let's move on to detailed examples for using some of the more complex core commands found in RedSkyBlock: Like the [player commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Player-Commands).
+That's it for setting up with commands! Now let's move on to detailed examples for using some of the more complex core commands found in RedSkyBlock like the [player commands](https://github.com/RedCraftGH/RedSkyBlock/wiki/Player-Commands) or if you can't wait jump right into [creating an island](https://github.com/RedCraftGH/RedSkyBlock/wiki/Creating-an-Island).
