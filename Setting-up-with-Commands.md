@@ -8,6 +8,8 @@ To begin, you should run `/is createworld <worldname>` `/is setworld <worldname>
 
 **The setzone command**: This command must be used to establish the boundaries of the custom island zone--the zone which holds the island template to copy when generating new islands--first use `/is setzone 1` at the first corner of the island zone then move to the second corner and use `/is setzone 2`.
 
+**The customspawn command**: This command must be used to establish the initial spawning point on custom islands. After setting zone pos 1 and zone pos 2, just stand where the player should spawn on the island and type `/is customspawn`.
+
 **The updatezone command**: This command will update any changes made within the designated island zone.
 
 Run the `/is updatezone` command.
