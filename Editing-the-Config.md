@@ -20,7 +20,6 @@ Here is a list of things you can change within the config file:
 * Zone World: This is the world that the plugin checks for an island zone in.
 * Island Interval: This value controls the distance (in blocks) between each created island.
 * Island Size: This value sets the boundary size of newly created islands.
-* Island Spawn Y: This value controls the Y value at which players will spawn when first creating their island. (NEEDS TO BE CHANGED DEPENDING ON THE HEIGHT OF YOUR ISLAND)
 * Keep Inventory: If true players will keep their inventory upon death.
 * Safe Void: If true players will not die if fallen into the void
 * Island Boundaries: If true boundaries will be erected around the player's islands so they may not exit their area.
