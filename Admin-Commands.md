@@ -3,6 +3,7 @@ Admin commands are very, very useful. And, for whatever reason you may need, the
 | Command                          | Description                            | Examples                  | Aliases     |
 |----------------------------------|----------------------------------------|---------------------------|-------------|
 | /is createworld <name>           | Create the Main SkyBlock world(s)      | /is createworld SkyBlock  | cw          |
+| /is customspawn                  | Update the island zone custom spawn    | /is customspawn           | cw          |
 | /is delete <player>              | Delete a player's SkyBlock island/data | /is delete NotRed         | none        |
 | /is netherzone <1/2>             | Set the nether zone boundaries         | /is netherzone            | none        |
 | /is reload                       | Reloads all skyblock data              | /is reload                | none        |
